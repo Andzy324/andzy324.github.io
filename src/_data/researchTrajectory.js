@@ -1,5 +1,5 @@
 export default [
   { phase: 'Past', description: 'Built foundations in visual localization, 3D object assets, and functional canonicalization for robotic manipulation.' },
-  { phase: 'Now', description: 'Studying open-world object representations and contact-aware video world models, including articulated interaction in explorable scenes.' },
-  { phase: 'Next', description: 'Connecting object-centric perception and generative world models to controllable physical interaction.' }
+  { phase: 'Now', description: 'Studying egocentric 3D hand reconstruction at TUM and robot-use agents at Agile Robots.' },
+  { phase: 'Next', description: 'Developing generative world models that predict how real scenes respond to robot actions.' }
 ];

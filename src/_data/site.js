@@ -12,7 +12,7 @@ export default {
   pathPrefix,
   title: "Boyang Zhong",
   description:
-    "Boyang Zhong is an M.Sc. researcher at TUM working on 3D vision, embodied AI, generative world models, and robotic manipulation.",
+    "Boyang Zhong is an M.Sc. student at TUM and a researcher at Agile Robots, interested in robot learning, 3D computer vision, and interactive world models.",
   language: "en",
   updated: buildDate,
   owner: {
