@@ -4,7 +4,7 @@ export default [
     type: 'Research Intern / Working Student (Research) · WRD Team, Agile Robots SE', area: 'generation',
     logos: [{ src: '/assets/logos/agile-robots.svg', width: 1024, height: 168, alt: 'Agile Robots logo' }, { src: '/assets/logos/agile-wrd.png', width: 434, height: 156, alt: 'Agile WRD logo', className: 'logo-wrd' }],
     mentors: [{ people: [{ name: 'Mahdi Mustapha Hamad', url: 'https://scholar.google.com/citations?hl=en&user=snIHZzcAAAAJ' }], organization: 'Tech Lead, Robot Learning Applications · Agile Robots SE' }],
-    contributions: ['Investigating robot-use agents, with a focus on how simulation and execution feedback can inform policy development.', 'Explored contact cues in egocentric human and robot data as supervision for world action models.']
+    contributions: ['Studying how coding agents use policy failures in simulation to refine the code that generates robot manipulation demonstrations.', 'Training policies via imitation learning on different demonstration sets and comparing task success on the same held-out scenes.', 'Explored contact cues in egocentric human and robot data as supervision for world action models.']
   },
   {
     id: 'tum-masters-thesis', title: 'Interactive World Models for Understanding and Manipulating Articulated Objects', date: 'Ongoing',
